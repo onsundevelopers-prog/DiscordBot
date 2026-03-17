@@ -71,5 +71,5 @@ cron.schedule('0 * * * *', () => {
 // Handle Login Errors
 client.login(process.env.DISCORD_TOKEN).catch(err => {
     console.error('Failed to login to Discord:', err.message);
-    console.log('Please make sure your DISCORD_TOKEN is correct in the .env file.');
+    console.log('Please make sure your DISCORD_TOKEN is correct in the discord.env file.');
 });
