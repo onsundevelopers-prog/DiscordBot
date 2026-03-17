@@ -1,4 +1,4 @@
-require('dotenv').config();
+require('dotenv').config({ path: 'discord.env' });
 const { Client, GatewayIntentBits } = require('discord.js');
 const { Anthropic } = require('@anthropic-ai/sdk');
 const cron = require('node-cron');

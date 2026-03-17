@@ -1,4 +1,4 @@
 node_modules
-.env
+discord.env
 .DS_Store
 package-lock.json
